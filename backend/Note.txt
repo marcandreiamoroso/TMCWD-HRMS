@@ -1,0 +1,10 @@
+This project uses the following:
+
+PHP 8.5.13 // enable some extensions on php.ini
+Composer using PHP 8.5.13
+Laravel 13.44.1
+MySQL 8.4.13
+Laravel Sanctum 4.5.0 // php artisan install:api
+
+// switch to PHP 8.5.13 if needed (terminal)
+$env:PATH = "C:\php-8.5;$env:PATH"
